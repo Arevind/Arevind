@@ -22,5 +22,5 @@ Privacy-first offline voice assistant using local LLM inference, faster-whisper 
 - Dockerized AI deployment
 
 Portfolio: https://arevind.github.io
-LinkedIn: <your-linkedin-url>
-Email: <your-professional-email>
+LinkedIn: linkedin.com/in/arevind-mohan
+Email: arevindmohan@gmail.com
